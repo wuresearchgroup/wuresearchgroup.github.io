@@ -1,5 +1,7 @@
 # Photos shown on /gallery/, newest first.
 # image: path under assets/img/group_photos/
+- image: AY2627_S1.jpg
+  caption: Group Dinner AY2026/27 Semester 1
 - image: group_dinner_20250522.png
   caption: Group Dinner 5.22.2025
 - image: graduates_2025.png
